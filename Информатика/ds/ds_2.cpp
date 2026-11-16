@@ -87,15 +87,8 @@ int main() {
                     float y2 = 3.0f * mathX - 6.0f;
 
                     float xCross = 9.0f / 8.0f;
-                     
-                    float w=0.15f; 
-                    bool v1 = std::abs(mathY - y1) < w;
-                    bool v2 = std::abs(mathY - y2) < w;
 
-                    if (v1 || v2) {
-                        zone = "line";
-                    }
-                    else if ((mathY < y1) && (mathY > y2)) {
+                    if ((mathY < y1) && (mathY > y2)) {
                         zone = "Zone 1";
                     }
                     else if ((mathY < y1) && (mathY < y2)) {
@@ -105,7 +98,7 @@ int main() {
                         zone = "Zone 3";
                     }
                     else {
-                        zone = "Zone 4"; 
+                        zone = "Zone 4"; // ИСПРАВЛЕНО: вместо пустого условия с опечаткой
                     }
 
                     // Обновление текста с координатами точки и номером зоны
