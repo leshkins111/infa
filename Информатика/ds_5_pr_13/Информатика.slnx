@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Console_ds/Console_ds.vcxproj" Id="b86579c3-bb99-4841-a9d1-d09d1f0cde21" />
+  <Project Path="Project1/Project1.vcxproj" Id="9c316522-31a9-4f3f-8fb9-2cb9c243a45b" />
+  <Project Path="UnitTest1/UnitTest1.vcxproj" />
+  <Project Path="UnitTest_ds/UnitTest_ds.vcxproj" />
+  <Project Path="Информатика/Информатика.vcxproj" Id="a7849f0b-ceb2-46e2-86d5-ad08a4b38ad2" />
+</Solution>
